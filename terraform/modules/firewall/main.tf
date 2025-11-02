@@ -1,0 +1,13 @@
+resource "google_compute_firewall" "minecraft_firewall" {
+  name    = var.name
+  network = var.network
+
+  allow {
+    protocol = "tcp"
+    ports    = var.ports
+  }
+
+  source_ranges = ["0.0.0.0/0"]
+
+  target_tags = var.target_tags
+}

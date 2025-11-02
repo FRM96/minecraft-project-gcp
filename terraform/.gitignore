@@ -1,0 +1,47 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+
+# Sensitive variable files
+terraform.tfvars
+terraform.tfvars.json
+*.tfvars
+*.tfvars.json
+
+# Local machine files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and runtime
+*.log
+logs/
+/mnt/
+/srv/
+
+# Build artifacts / server binaries
+server.jar
+forge-installer.jar
+
+# SSH / keys
+*.pem
+*.key
+*.p12
+
+# GCP / Google credentials (common filenames)
+credentials.json
+*-credentials.json
+
+# Misc
+.env
